@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel's Upholstery | Auto, Marine &amp; Furniture Upholstery — Holiday, FL</title>
+<meta name="description" content="Gabriel's Upholstery in Holiday, FL — custom automotive, marine and furniture upholstery. Seats, dashboards, boat interiors, leather &amp; vinyl, headliners, repairs and full restoration. Fair prices, done on time. Rated 4.7 on Google.">
+<meta name="author" content="Gabriel's Upholstery">
+<meta name="theme-color" content="#0a0d0e">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gabriel's Upholstery | Auto, Marine &amp; Furniture Upholstery">
+<meta property="og:description" content="Custom seats, dashboards, boat interiors and furniture — rebuilt to look better than new in Holiday, FL. Fair prices, done on time. Rated 4.7 on Google.">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://wilsoninnovations.net/gabriels-upholstery/">
+<meta property="og:image" content="https://wilsoninnovations.net/gabriels-upholstery/images/hero-seat.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gabriel's Upholstery | Auto, Marine &amp; Furniture Upholstery">
+<meta name="twitter:description" content="Custom seats, dashboards, boat interiors and furniture — rebuilt to look better than new in Holiday, FL. Rated 4.7 on Google.">
+<meta name="twitter:image" content="https://wilsoninnovations.net/gabriels-upholstery/images/hero-seat.jpg">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Staatliches&family=Chivo:ital,wght@0,300;0,400;0,500;0,600;0,700;0,900;1,400&display=swap" rel="stylesheet">
+
+<!-- Structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Gabriel's Upholstery",
+  "description": "Custom automotive, marine and furniture upholstery in Holiday, Florida. Seat repair and reupholstery, dashboards and interior trim, boat and marine interiors, leather and vinyl restoration, headliners, custom embroidery, plus repairs and full restoration.",
+  "url": "https://wilsoninnovations.net/gabriels-upholstery/",
+  "image": "https://wilsoninnovations.net/gabriels-upholstery/images/hero-seat.jpg",
+  "telephone": "+17273254311",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "2514 Aloha Pl",
+    "addressLocality": "Holiday",
+    "addressRegion": "FL",
+    "postalCode": "34691",
+    "addressCountry": "US"
+  },
+  "areaServed": "Holiday, Tarpon Springs, New Port Richey and the Tampa Bay area, Florida",
+  "knowsAbout": ["Automotive upholstery", "Marine upholstery", "Furniture upholstery", "Seat repair", "Dashboard restoration", "Leather and vinyl restoration", "Headliners", "Custom embroidery", "Repairs and restoration"],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "09:30", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:30", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:30", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "09:30", "closes": "17:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "15:00" }
+  ],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.7",
+    "reviewCount": "30"
+  }
+}
+</script>
+
+<style>
+/* =========================================================================
+   GABRIEL'S UPHOLSTERY — dark editorial showpiece ("Cyan Garage")
+   Matte-black + graphite canvas · living cyan-teal aurora · film grain.
+   Display: Staatliches (condensed caps) · Body/UI: Chivo
+   All motion is transform/opacity (+ one-shot blur reveals), gated behind
+   prefers-reduced-motion.
+   ========================================================================= */
+:root{
+  --ink:#0a0d0e;
+  --ink-2:#0f1416;
+  --ink-3:#161d20;
+
+  --paper:#edf5f4;
+  --paper-dim:#a6b8b8;
+  --paper-faint:#7b9092;
+
+  /* the signal — cool cyan-teal */
+  --teal:#16bcb0;
+  --teal-bright:#33e6d7;
+  --teal-soft:#7bf0e6;
+  --teal-deep:#0a6a63;
+
+  /* graphite micro-accent */
+  --steel:#7d9598;
+  --steel-soft:#a7bcbd;
+
+  --line:rgba(123,240,230,.14);
+  --line-soft:rgba(123,240,230,.075);
+  --glass:rgba(224,255,252,.035);
+  --glass-2:rgba(224,255,252,.06);
+
+  --shadow-lg:0 30px 70px -30px rgba(0,0,0,.86);
+  --shadow-glow:0 0 0 1px var(--line), 0 24px 60px -32px rgba(22,188,176,.5);
+  --ease:cubic-bezier(.2,.7,.2,1);
+  --maxw:1180px;
+}
+
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--ink);
+  color:var(--paper);
+  font-family:"Chivo",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  font-size:17px;
+  line-height:1.65;
+  letter-spacing:.002em;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:"Staatliches",Impact,sans-serif;font-weight:400;letter-spacing:.012em;line-height:.98;margin:0;text-transform:uppercase}
+p{margin:0}
+
+.wrap{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:clamp(20px,5vw,44px)}
+
+.grad{
+  background:linear-gradient(96deg,var(--teal-bright) 0%,var(--teal-soft) 45%,var(--steel-soft) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.eyebrow{
+  font-family:"Chivo",sans-serif;font-weight:600;
+  font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;
+  color:var(--teal-soft);display:inline-flex;align-items:center;gap:.7em;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,transparent,var(--teal))}
+
+@media (prefers-reduced-motion: reduce){
+  *{animation:none !important;scroll-behavior:auto !important}
+}
+
+/* ---------- living background ---------- */
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none}
+.aurora i{
+  position:absolute;display:block;border-radius:50%;filter:blur(72px);opacity:.46;
+  mix-blend-mode:screen;
+}
+.aurora i:nth-child(1){
+  width:70vmax;height:70vmax;top:-28vmax;left:-18vmax;
+  background:radial-gradient(circle at 40% 40%,rgba(22,188,176,.6),transparent 62%);
+  animation:drift1 36s ease-in-out infinite alternate;
+}
+.aurora i:nth-child(2){
+  width:58vmax;height:58vmax;bottom:-26vmax;right:-16vmax;
+  background:radial-gradient(circle at 50% 50%,rgba(10,106,99,.72),transparent 60%);
+  animation:drift2 42s ease-in-out infinite alternate;
+}
+.aurora i:nth-child(3){
+  width:44vmax;height:44vmax;top:34%;right:10%;
+  background:radial-gradient(circle at 50% 50%,rgba(51,230,215,.34),transparent 62%);
+  animation:drift3 48s ease-in-out infinite alternate;
+}
+@keyframes drift1{from{transform:translate(0,0) scale(1)}to{transform:translate(7vmax,5vmax) scale(1.12)}}
+@keyframes drift2{from{transform:translate(0,0) scale(1)}to{transform:translate(-6vmax,-4vmax) scale(1.1)}}
+@keyframes drift3{from{transform:translate(0,0)}to{transform:translate(-5vmax,6vmax)}}
+@media (max-width:700px){
+  .aurora i:nth-child(1){width:100vmax;height:100vmax;top:-48vmax;left:-34vmax}
+  .aurora i:nth-child(3){display:none}
+}
+@media (prefers-reduced-motion: reduce){.aurora i{animation:none !important}}
+.grain{
+  position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.05;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  transition:background .3s var(--ease),border-color .3s var(--ease),backdrop-filter .3s var(--ease);
+  border-bottom:1px solid transparent;
+}
+header.site.is-scrolled{
+  background:rgba(10,13,14,.78);backdrop-filter:blur(14px) saturate(1.2);
+  border-bottom-color:var(--line);
+}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:70px}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand .mark{
+  width:42px;height:42px;flex:none;border-radius:11px;
+  background:linear-gradient(150deg,var(--teal) 0%,var(--teal-deep) 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 8px 20px -8px rgba(22,188,176,.7);
+  display:grid;place-items:center;font-family:"Staatliches",sans-serif;font-weight:400;
+  font-size:1.5rem;color:#04211f;
+}
+.brand .bt{display:flex;flex-direction:column;line-height:1.02;min-width:0}
+.brand .bt b{font-family:"Staatliches",sans-serif;font-weight:400;font-size:1.34rem;letter-spacing:.02em;text-transform:uppercase}
+.brand .bt span{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:var(--paper-faint)}
+.nav{display:flex;align-items:center;gap:30px}
+.nav a.lk{font-size:.9rem;font-weight:500;color:var(--paper-dim);transition:color .2s}
+.nav a.lk:hover{color:var(--paper)}
+@media (max-width:880px){.nav a.lk{display:none}}
+
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  font-family:"Chivo",sans-serif;font-weight:700;font-size:.94rem;letter-spacing:.01em;
+  padding:.72em 1.3em;border-radius:12px;cursor:pointer;border:0;
+  position:relative;overflow:hidden;white-space:nowrap;
+  transition:transform .25s var(--ease),box-shadow .25s var(--ease);
+}
+.btn svg{width:1.05em;height:1.05em;flex:none}
+.btn-primary{
+  color:#04211f;background:linear-gradient(120deg,var(--teal-bright),var(--teal) 60%,var(--teal-deep));
+  box-shadow:0 12px 30px -12px rgba(22,188,176,.85),inset 0 1px 0 rgba(255,255,255,.35);
+}
+.btn-primary::after{
+  content:"";position:absolute;inset:0;transform:translateX(-120%);
+  background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);
+  transition:transform .7s var(--ease);
+}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 18px 38px -14px rgba(22,188,176,.95),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn-primary:hover::after{transform:translateX(120%)}
+.btn-ghost{
+  color:var(--paper);background:var(--glass);
+  border:1px solid var(--line);backdrop-filter:blur(6px);
+}
+.btn-ghost:hover{transform:translateY(-2px);background:var(--glass-2);border-color:rgba(123,240,230,.34)}
+.btn-lg{font-size:1.01rem;padding:.85em 1.6em}
+.header-cta{flex:none}
+@media (max-width:600px){
+  .bar{height:62px}
+  .header-cta .lbl{display:none}
+  .header-cta{padding:.72em .82em}
+  .brand .mark{width:38px;height:38px;font-size:1.32rem}
+  .brand .bt b{font-size:1.18rem}
+}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:clamp(560px,90vh,820px);display:flex;align-items:center;padding:clamp(28px,5vh,60px) 0}
+.hero-grid{display:grid;grid-template-columns:1.06fr .94fr;gap:clamp(28px,4vw,58px);align-items:center;width:100%}
+.hero h1{font-size:clamp(3rem,7vw,5.3rem);max-width:15ch;text-wrap:balance;letter-spacing:.008em}
+.hero .lead{margin-top:1.15rem;font-size:clamp(1.04rem,1.5vw,1.2rem);color:var(--paper-dim);max-width:47ch;line-height:1.62}
+.hero .cta-row{margin-top:1.7rem;display:flex;flex-wrap:wrap;gap:14px}
+.hero .eyebrow{margin-bottom:1.1rem}
+
+.trust-chip{
+  margin-top:1.85rem;display:inline-flex;align-items:center;gap:18px;flex-wrap:wrap;
+  padding:14px 20px;border-radius:15px;
+  background:var(--glass);border:1px solid var(--line);backdrop-filter:blur(8px);
+  box-shadow:var(--shadow-lg);
+}
+.trust-chip .stars{display:flex;gap:2px;color:var(--teal-soft)}
+.trust-chip .stars svg{width:16px;height:16px}
+.tc-item{display:flex;flex-direction:column;line-height:1.1}
+.tc-item b{font-family:"Staatliches",sans-serif;font-weight:400;font-size:1.34rem;letter-spacing:.02em}
+.tc-item span{font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--paper-faint)}
+.tc-div{width:1px;height:30px;background:var(--line)}
+
+.hero-media{position:relative}
+.hero-card{
+  position:relative;border-radius:20px;overflow:hidden;
+  padding:3px;background:linear-gradient(150deg,rgba(51,230,215,.7),rgba(10,106,99,.15) 45%,rgba(167,188,189,.35));
+  box-shadow:var(--shadow-lg);
+}
+.hero-card>img{border-radius:17px;width:100%;height:clamp(370px,54vh,548px);object-fit:cover;object-position:50% 44%}
+.hero-tag{
+  position:absolute;left:16px;bottom:16px;z-index:2;
+  display:inline-flex;align-items:center;gap:9px;
+  padding:9px 15px;border-radius:12px;
+  background:rgba(10,13,14,.62);backdrop-filter:blur(10px);border:1px solid var(--line);
+  font-size:.82rem;font-weight:600;color:var(--paper);
+}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--teal-bright);box-shadow:0 0 12px 2px rgba(51,230,215,.8)}
+.hero-badge{
+  position:absolute;top:-16px;right:-14px;z-index:3;
+  width:96px;height:96px;border-radius:50%;
+  background:linear-gradient(150deg,var(--teal) 0%,var(--teal-deep) 100%);
+  box-shadow:0 16px 40px -16px rgba(22,188,176,.9),inset 0 1px 0 rgba(255,255,255,.28);
+  display:grid;place-items:center;text-align:center;transform:rotate(7deg);
+}
+.hero-badge b{font-family:"Staatliches",sans-serif;font-size:1.7rem;font-weight:400;line-height:1;color:#04211f}
+.hero-badge span{font-size:.54rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(4,33,31,.82);margin-top:2px;font-weight:700;font-family:"Chivo",sans-serif}
+@media (max-width:1080px){.hero-card>img{height:clamp(340px,46vh,480px)}}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .hero{min-height:0;padding-top:24px}
+  .hero-media{order:0;max-width:560px;margin-inline:auto;width:100%}
+  .hero h1{max-width:18ch}
+}
+@media (max-width:600px){
+  .hero-card>img{height:auto;aspect-ratio:4/5;max-height:54vh}
+  .hero-badge{width:80px;height:80px;top:-12px;right:-8px}
+  .hero-badge b{font-size:1.42rem}
+  .trust-chip{gap:12px;padding:12px 15px;width:100%}
+  .hero .cta-row .btn{flex:1 1 auto}
+}
+
+/* ---------- marquee ---------- */
+.marquee{border-block:1px solid var(--line);background:rgba(15,20,22,.5);overflow:hidden;padding:15px 0}
+.marquee .track{display:flex;gap:0;white-space:nowrap;width:max-content;animation:scroll 36s linear infinite}
+@media (prefers-reduced-motion: reduce){.marquee .track{animation:none;flex-wrap:wrap;white-space:normal;width:auto;justify-content:center}}
+.marquee .track span{
+  font-family:"Staatliches",sans-serif;font-size:1.1rem;letter-spacing:.04em;color:var(--paper-dim);
+  text-transform:uppercase;padding-inline:24px;display:inline-flex;align-items:center;gap:24px;
+}
+.marquee .track span::after{content:"◆";color:var(--teal);font-size:.55rem}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ---------- section shell ---------- */
+section{position:relative}
+.band{padding-top:clamp(64px,9vh,112px);padding-bottom:clamp(64px,9vh,112px)}
+.band-tint{background:linear-gradient(180deg,rgba(15,20,22,.6),rgba(22,29,32,.35));border-block:1px solid var(--line-soft)}
+.sec-head{max-width:660px;margin-bottom:clamp(34px,5vh,56px)}
+.sec-head.center{margin-inline:auto;text-align:center}
+.sec-head h2{font-size:clamp(2.3rem,4.6vw,3.7rem);margin-top:.6rem;text-wrap:balance;letter-spacing:.01em}
+.sec-head p{margin-top:1rem;color:var(--paper-dim);font-size:1.06rem}
+
+/* ---------- services ---------- */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:900px){.svc-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.svc-grid{grid-template-columns:1fr}}
+.svc{
+  padding:28px 26px 30px;border-radius:18px;
+  background:var(--glass);border:1px solid var(--line);
+  transition:transform .3s var(--ease),border-color .3s var(--ease),background .3s var(--ease);
+  position:relative;overflow:hidden;
+}
+.svc:hover{transform:translateY(-5px);border-color:rgba(123,240,230,.32);background:var(--glass-2)}
+.svc .ic{
+  width:50px;height:50px;border-radius:13px;display:grid;place-items:center;margin-bottom:18px;
+  background:linear-gradient(150deg,rgba(51,230,215,.24),rgba(10,106,99,.14));
+  border:1px solid var(--line);color:var(--teal-soft);
+}
+.svc .ic svg{width:24px;height:24px}
+.svc h3{font-size:1.5rem;font-weight:400;letter-spacing:.014em}
+.svc p{margin-top:.5rem;color:var(--paper-dim);font-size:.98rem;line-height:1.6}
+
+/* ---------- gallery (masonry) ---------- */
+.gal{columns:3;column-gap:16px}
+@media (max-width:820px){.gal{columns:2}}
+@media (max-width:520px){.gal{columns:1}}
+.gitem{
+  position:relative;overflow:hidden;border-radius:16px;border:1px solid var(--line);
+  background:var(--ink-2);break-inside:avoid;margin-bottom:16px;
+}
+.gitem img{width:100%;height:auto;display:block;transition:transform .8s var(--ease)}
+.gitem:hover img{transform:scale(1.05)}
+.gitem figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:30px 16px 13px;
+  font-size:.85rem;font-weight:600;color:var(--paper);
+  background:linear-gradient(0deg,rgba(6,9,10,.9),transparent);
+}
+
+/* ---------- how it works ---------- */
+.diff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media (max-width:820px){.diff-grid{grid-template-columns:1fr}}
+.diff{display:flex;gap:18px;align-items:flex-start}
+.diff .n{
+  font-family:"Staatliches",sans-serif;font-size:1.7rem;font-weight:400;flex:none;
+  width:54px;height:54px;border-radius:50%;display:grid;place-items:center;
+  color:var(--teal-soft);border:1px solid var(--line);background:var(--glass);
+}
+.diff h3{font-size:1.4rem;font-weight:400;letter-spacing:.014em}
+.diff p{margin-top:.35rem;color:var(--paper-dim);font-size:.98rem;line-height:1.58}
+
+/* ---------- reviews ---------- */
+.rev-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:clamp(30px,4vh,50px)}
+.rev-score{display:flex;align-items:center;gap:16px}
+.rev-score .big{font-family:"Staatliches",sans-serif;font-size:3.6rem;font-weight:400;line-height:1;letter-spacing:.02em}
+.rev-score .stars{display:flex;gap:3px;color:var(--teal-soft)}
+.rev-score .stars svg{width:19px;height:19px}
+.rev-score .sub{font-size:.86rem;color:var(--paper-faint);margin-top:3px}
+.rev-grid{columns:3;column-gap:20px}
+@media (max-width:900px){.rev-grid{columns:2}}
+@media (max-width:600px){.rev-grid{columns:1}}
+.rev{
+  break-inside:avoid;margin-bottom:20px;padding:24px 24px 22px;border-radius:16px;
+  background:var(--glass);border:1px solid var(--line);
+}
+.rev .qm{font-family:"Staatliches",sans-serif;font-size:2.6rem;line-height:.5;color:var(--teal);opacity:.6;height:.55em}
+.rev .stars{display:flex;gap:2px;color:var(--teal-soft);margin:2px 0 12px}
+.rev .stars svg{width:14px;height:14px}
+.rev p{font-size:.97rem;color:var(--paper);line-height:1.62}
+.rev .who{margin-top:15px;display:flex;align-items:center;gap:11px}
+.rev .who .av{
+  width:37px;height:37px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-family:"Chivo",sans-serif;font-weight:700;font-size:.82rem;color:#04211f;line-height:1;
+  background:linear-gradient(150deg,var(--teal-bright),var(--teal-deep));
+}
+.rev .who b{font-size:.92rem;font-weight:700}
+.rev .who span{display:block;font-size:.72rem;color:var(--paper-faint)}
+
+/* ---------- info / hours ---------- */
+.info-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:start}
+@media (max-width:820px){.info-grid{grid-template-columns:1fr}}
+.shopshot{border-radius:18px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-lg);position:relative;aspect-ratio:5/6}
+.shopshot img{width:100%;height:100%;object-fit:cover;object-position:50% 42%;display:block}
+@media (max-width:820px){.shopshot{aspect-ratio:16/11}}
+.info-stack{display:flex;flex-direction:column;gap:26px}
+.panel{padding:28px 28px 30px;border-radius:18px;background:var(--glass);border:1px solid var(--line)}
+.panel h3{font-size:1.5rem;font-weight:400;margin-bottom:16px;display:flex;align-items:center;gap:10px;letter-spacing:.014em}
+.panel h3 svg{width:20px;height:20px;color:var(--teal-soft)}
+.hrs{list-style:none;margin:0;padding:0}
+.hrs li{display:flex;justify-content:space-between;gap:16px;padding:9px 0;border-bottom:1px solid var(--line-soft);font-size:.96rem}
+.hrs li:last-child{border-bottom:0}
+.hrs li.today{color:var(--teal-soft);font-weight:700}
+.hrs li span:first-child{color:var(--paper-dim)}
+.hrs li.today span:first-child{color:var(--teal-soft)}
+.info-line{display:flex;gap:12px;align-items:flex-start;margin-bottom:16px;font-size:.98rem;color:var(--paper-dim)}
+.info-line svg{width:19px;height:19px;color:var(--teal-soft);flex:none;margin-top:3px}
+.info-line b{color:var(--paper);font-weight:700;display:block}
+.info-cta{margin-top:8px;display:flex;flex-wrap:wrap;gap:12px}
+
+/* ---------- final cta ---------- */
+.finale{position:relative;text-align:center;padding:clamp(70px,11vh,128px) 0;overflow:hidden}
+.finale h2{font-size:clamp(2.6rem,5.6vw,4.2rem);max-width:16ch;margin-inline:auto;text-wrap:balance;letter-spacing:.01em}
+.finale p{margin-top:1.05rem;color:var(--paper-dim);font-size:1.12rem;max-width:46ch;margin-inline:auto}
+.finale .cta-row{margin-top:1.9rem;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.finale .ph{margin-top:1.25rem;font-family:"Chivo",sans-serif;font-weight:900;font-size:1.7rem;letter-spacing:.01em}
+.finale .ph a{color:var(--teal-soft)}
+
+/* ---------- footer ---------- */
+footer.site{border-top:1px solid var(--line);padding:44px 0 34px;background:rgba(10,13,14,.6)}
+.foot-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:26px;align-items:flex-start}
+.foot-brand{display:flex;align-items:center;gap:12px}
+.foot-brand .mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(150deg,var(--teal),var(--teal-deep));display:grid;place-items:center;font-family:"Staatliches",sans-serif;font-size:1.4rem;color:#04211f}
+.foot-brand b{font-family:"Staatliches",sans-serif;font-size:1.3rem;letter-spacing:.02em;text-transform:uppercase}
+.foot-brand span{display:block;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--paper-faint)}
+.foot-col h4{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--paper-faint);margin:0 0 12px;font-weight:700}
+.foot-col a,.foot-col p{display:block;color:var(--paper-dim);font-size:.94rem;margin-bottom:8px}
+.foot-col a:hover{color:var(--paper)}
+.foot-bottom{margin-top:34px;padding-top:22px;border-top:1px solid var(--line-soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.82rem;color:var(--paper-faint)}
+.foot-bottom a{color:var(--teal-soft)}
+
+/* ---------- reveal ---------- */
+.js .reveal{opacity:0;transform:translateY(26px) scale(.975);filter:blur(7px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
+.js .reveal.is-visible{opacity:1;transform:none;filter:none}
+.svc-grid>.reveal:nth-child(2),.diff-grid>.reveal:nth-child(2){transition-delay:.1s}
+.svc-grid>.reveal:nth-child(3),.diff-grid>.reveal:nth-child(3){transition-delay:.2s}
+.svc-grid>.reveal:nth-child(4){transition-delay:.1s}
+.svc-grid>.reveal:nth-child(5){transition-delay:.2s}
+.svc-grid>.reveal:nth-child(6){transition-delay:.3s}
+@media (prefers-reduced-motion: reduce){.js .reveal{opacity:1 !important;transform:none !important;filter:none !important}}
+</style>
+</head>
+<body>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Gabriel's Upholstery home">
+      <span class="mark">G</span>
+      <span class="bt"><b>Gabriel's</b><span>Upholstery</span></span>
+    </a>
+    <nav class="nav">
+      <a class="lk" href="#services">Services</a>
+      <a class="lk" href="#work">Work</a>
+      <a class="lk" href="#reviews">Reviews</a>
+      <a class="lk" href="#visit">Visit</a>
+      <a class="btn btn-primary header-cta" href="tel:+17273254311" aria-label="Call Gabriel's Upholstery at (727) 325-4311">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="lbl">(727) 325-4311</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">Auto · Marine · Furniture Upholstery · Holiday, FL</span>
+        <h1>Interiors rebuilt to look <span class="grad">better than new.</span></h1>
+        <p class="lead">From leather seats and dashboards to boat interiors and furniture, Gabriel's Upholstery handles custom work, repairs and full restoration — at a fair price, and done on time.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="tel:+17273254311">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call for a quote
+          </a>
+          <a class="btn btn-ghost btn-lg" href="sms:+17273254311">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Text a photo
+          </a>
+        </div>
+        <div class="trust-chip">
+          <div class="stars" aria-label="Rated 4.7 out of 5">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="tc-item"><b>4.7</b><span>Google rating</span></div>
+          <div class="tc-div"></div>
+          <div class="tc-item"><b>30</b><span>Reviews</span></div>
+          <div class="tc-div"></div>
+          <div class="tc-item"><b>On&nbsp;time</b><span>Most jobs</span></div>
+        </div>
+      </div>
+      <div class="hero-media reveal">
+        <div class="hero-card">
+          <div class="hero-badge"><b>4.7</b><span>★ Google</span></div>
+          <img src="images/hero-seat.jpg" alt="Reupholstered grey leather front seat and door panel inside a vehicle, work by Gabriel's Upholstery" width="906" height="1472">
+          <div class="hero-tag"><i></i>Automotive upholstery</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>Automotive Upholstery</span><span>Marine Upholstery</span><span>Furniture Upholstery</span><span>Dashboards &amp; Trim</span><span>Leather &amp; Vinyl</span><span>Headliners</span><span>Custom Embroidery</span><span>Repairs &amp; Restoration</span>
+      <span>Automotive Upholstery</span><span>Marine Upholstery</span><span>Furniture Upholstery</span><span>Dashboards &amp; Trim</span><span>Leather &amp; Vinyl</span><span>Headliners</span><span>Custom Embroidery</span><span>Repairs &amp; Restoration</span>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section id="services" class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">What we cover</span>
+        <h2>Custom upholstery for anything you sit in</h2>
+        <p>Cars, trucks, boats and furniture — Gabriel's rebuilds worn, torn and tired interiors with materials that hold up to Florida sun, salt and daily use.</p>
+      </div>
+      <div class="svc-grid">
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v4"/><path d="M4 12h16a2 2 0 0 1 2 2v3H2v-3a2 2 0 0 1 2-2z"/><path d="M6 17v3M18 17v3"/></svg></div>
+          <h3>Automotive Upholstery</h3>
+          <p>Seats, bench seats, door panels and dashboards re-covered and rebuilt — from daily drivers to classics and modern EVs like the Lucid Air.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20a6 6 0 0 0 6-6V4H4v10"/><path d="M22 4h-8v10a6 6 0 0 0 6 6"/><path d="M8 8h6"/></svg></div>
+          <h3>Marine Upholstery</h3>
+          <p>Boat seats, benches, cushions and full deck interiors redone in marine-grade vinyl built to shrug off water, sun and salt air.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v3"/><path d="M3 10h18a1 1 0 0 1 1 1v5H2v-5a1 1 0 0 1 1-1z"/><path d="M5 16v3M19 16v3"/></svg></div>
+          <h3>Furniture Upholstery</h3>
+          <p>Recliners, chairs, sofas and cushions brought back to life — re-covered and repaired for the home, office or shop.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 1 7 7c0 3-2 4-2 7a5 5 0 0 1-10 0c0-3-2-4-2-7a7 7 0 0 1 7-7z"/></svg></div>
+          <h3>Leather &amp; Vinyl Restoration</h3>
+          <p>Faded, cracked or split leather and vinyl repaired, re-dyed or fully replaced so seats and trim match and feel new again.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 12h18M3 17h18"/><circle cx="7" cy="7" r="1.4" fill="currentColor"/><circle cx="14" cy="12" r="1.4" fill="currentColor"/><circle cx="10" cy="17" r="1.4" fill="currentColor"/></svg></div>
+          <h3>Headliners &amp; Embroidery</h3>
+          <p>Sagging headliners re-covered — including fiber-optic "starlight" headliners — plus custom embroidery to personalize the finish.</p>
+        </div>
+        <div class="svc reveal">
+          <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4l-6 6a1.5 1.5 0 0 0 2.1 2.1l6-6a4 4 0 0 0 5.4-5.4l-2.3 2.3-2.1-2.1z"/></svg></div>
+          <h3>Repairs &amp; Restoration</h3>
+          <p>Tears, burns, worn seams and full interior restorations — a trusted repair shop for local drivers and auto dealers alike.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORK / GALLERY -->
+  <section id="work" class="band band-tint">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Recent work</span>
+        <h2>Real interiors off the bench</h2>
+        <p>A look at jobs done in the Holiday shop — automotive seats, marine interiors, custom benches and furniture.</p>
+      </div>
+      <div class="gal">
+        <figure class="gitem reveal">
+          <img src="images/marine-cream.jpg" alt="White boat with wraparound cream marine upholstery seating, reupholstered by Gabriel's Upholstery" loading="lazy" width="1400" height="1050">
+          <figcaption>Marine interior in cream vinyl</figcaption>
+        </figure>
+        <figure class="gitem reveal">
+          <img src="images/bench-twotone.jpg" alt="Two-tone bench seat re-covered in oxblood vinyl with a bright teal center stripe" loading="lazy" width="900" height="1200">
+          <figcaption>Custom two-tone bench seat</figcaption>
+        </figure>
+        <figure class="gitem reveal">
+          <img src="images/marine-red.jpg" alt="Boat deck interior with white seating and red accent trim around the center console" loading="lazy" width="1300" height="622">
+          <figcaption>Boat interior with custom red accents</figcaption>
+        </figure>
+        <figure class="gitem reveal">
+          <img src="images/furniture-recliner.jpg" alt="Cream leather recliner armchair freshly reupholstered on the workbench in the shop" loading="lazy" width="900" height="1200">
+          <figcaption>Furniture reupholstery — leather recliner</figcaption>
+        </figure>
+        <figure class="gitem reveal">
+          <img src="images/dash-work.jpg" alt="Ford truck dashboard pulled apart on the bench for dash restoration and rebuild" loading="lazy" width="722" height="406">
+          <figcaption>Dashboard restoration in progress</figcaption>
+        </figure>
+        <figure class="gitem reveal">
+          <img src="images/marine-deck.jpg" alt="White and grey boat deck seating reupholstered in marine vinyl" loading="lazy" width="526" height="1200">
+          <figcaption>Fresh marine deck seating</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="band">
+    <div class="wrap">
+      <div class="sec-head center reveal">
+        <span class="eyebrow">How it works</span>
+        <h2>Simple, honest, and done on time</h2>
+      </div>
+      <div class="diff-grid">
+        <div class="diff reveal">
+          <span class="n">1</span>
+          <div>
+            <h3>Send a photo</h3>
+            <p>Call or text a picture of your seat, dash, boat interior or furniture. Describe what you need and get a straight quote before anything comes apart.</p>
+          </div>
+        </div>
+        <div class="diff reveal">
+          <span class="n">2</span>
+          <div>
+            <h3>Bring it in</h3>
+            <p>Drop the vehicle, boat seat or furniture piece at the Holiday shop. Gabriel and the team handle the work — cutting, stitching and fitting themselves.</p>
+          </div>
+        </div>
+        <div class="diff reveal">
+          <span class="n">3</span>
+          <div>
+            <h3>Pick it up</h3>
+            <p>You get it back at a fair price, finished on time, and looking better than new — the kind of work customers come back to for years.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" class="band band-tint">
+    <div class="wrap">
+      <div class="rev-head reveal">
+        <div class="sec-head" style="margin-bottom:0">
+          <span class="eyebrow">From their customers</span>
+          <h2>Rated 4.7 on Google</h2>
+        </div>
+        <div class="rev-score">
+          <span class="big">4.7</span>
+          <div>
+            <div class="stars" aria-label="4.7 out of 5 stars">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
+            <div class="sub">Based on 30 Google reviews</div>
+          </div>
+        </div>
+      </div>
+      <div class="rev-grid">
+        <figure class="rev">
+          <div class="qm">&ldquo;</div>
+          <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <p>I couldn't be happier with the work Gabriel did on my dash! The craftsmanship is top-notch, and the attention to detail is incredible. They treated my car like it was their own, and the results speak for themselves. The team was professional, friendly, and had my dash done on time. If you need any upholstery work, this is the place to go. Highly recommend!</p>
+          <div class="who"><span class="av">R</span><div><b>Richard K.</b><span>Dashboard restoration</span></div></div>
+        </figure>
+        <figure class="rev">
+          <div class="qm">&ldquo;</div>
+          <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <p>Beautiful work done on my Lucid Air. Kind and respectful company who have your best interest at heart. Highly recommend.</p>
+          <div class="who"><span class="av">C</span><div><b>C.L. D.</b><span>Lucid Air interior</span></div></div>
+        </figure>
+        <figure class="rev">
+          <div class="qm">&ldquo;</div>
+          <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <p>Great work, efficient, and skilled! Gabriel has been our go-to for years now. Highly recommend, highly appreciated!!</p>
+          <div class="who"><span class="av">H</span><div><b>Hector R.</b><span>Longtime customer</span></div></div>
+        </figure>
+        <figure class="rev">
+          <div class="qm">&ldquo;</div>
+          <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <p>Gabriel did a fine job at a fair price in good time. We're very happy with the results.</p>
+          <div class="who"><span class="av">C</span><div><b>Charles K.</b><span>Auto upholstery</span></div></div>
+        </figure>
+        <figure class="rev">
+          <div class="qm">&ldquo;</div>
+          <div class="stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
+          <p>When they moved from Grand Boulevard, I thought they were out of business — until I saw a change of address about a year later. They've done lots of repair work for me and always do a good job.</p>
+          <div class="who"><span class="av">QA</span><div><b>Quality Auto Sales</b><span>Repeat auto-shop client</span></div></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT / HOURS -->
+  <section id="visit" class="band">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Visit the shop</span>
+        <h2>Find us in Holiday</h2>
+      </div>
+      <div class="info-grid">
+        <div class="shopshot reveal">
+          <img src="images/shop-front.jpg" alt="Glass-door entrance of Gabriel's Upholstery in Holiday, FL, with the shop's logo decal reading Marine, Furniture, Auto" loading="lazy" width="594" height="568">
+        </div>
+        <div class="info-stack">
+          <div class="panel reveal">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Location &amp; contact</h3>
+            <div class="info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><span><b>Gabriel's Upholstery</b>2514 Aloha Pl<br>Holiday, FL 34691</span></div>
+            <div class="info-line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span><b>Call or text</b><a href="tel:+17273254311">(727) 325-4311</a></span></div>
+            <div class="info-cta">
+              <a class="btn btn-primary" href="tel:+17273254311">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                Call now
+              </a>
+              <a class="btn btn-ghost" href="sms:+17273254311">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                Text a photo
+              </a>
+            </div>
+          </div>
+          <div class="panel reveal">
+            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Hours</h3>
+            <ul class="hrs">
+              <li data-day="1"><span>Monday</span><span>9:30 AM – 5:00 PM</span></li>
+              <li data-day="2"><span>Tuesday</span><span>9:00 AM – 5:00 PM</span></li>
+              <li data-day="3"><span>Wednesday</span><span>9:30 AM – 5:00 PM</span></li>
+              <li data-day="4"><span>Thursday</span><span>9:30 AM – 5:00 PM</span></li>
+              <li data-day="5"><span>Friday</span><span>9:30 AM – 5:30 PM</span></li>
+              <li data-day="6"><span>Saturday</span><span>10:00 AM – 3:00 PM</span></li>
+              <li data-day="0"><span>Sunday</span><span>Closed</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINALE -->
+  <section class="finale band-tint">
+    <div class="wrap">
+      <h2 class="reveal">Ready to bring your interior back?</h2>
+      <p class="reveal">Text a photo of what needs work — a seat, a dash, a boat interior or a favorite chair — and get a straight quote from Gabriel's Upholstery.</p>
+      <div class="cta-row reveal">
+        <a class="btn btn-primary btn-lg" href="tel:+17273254311">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Gabriel's
+        </a>
+        <a class="btn btn-ghost btn-lg" href="sms:+17273254311">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Text a photo
+        </a>
+      </div>
+      <div class="ph reveal"><a href="tel:+17273254311">(727) 325-4311</a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <div class="foot-brand">
+          <span class="mark">G</span>
+          <div><b>Gabriel's Upholstery</b><span>Auto · Marine · Furniture</span></div>
+        </div>
+        <p style="margin-top:16px;max-width:34ch">Custom upholstery and interior restoration in Holiday, FL — cars, boats and furniture, serving the Tampa Bay area.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="#services">Automotive upholstery</a>
+        <a href="#services">Marine upholstery</a>
+        <a href="#services">Furniture upholstery</a>
+        <a href="#services">Repairs &amp; restoration</a>
+      </div>
+      <div class="foot-col">
+        <h4>Visit</h4>
+        <p>2514 Aloha Pl<br>Holiday, FL 34691</p>
+        <a href="tel:+17273254311">(727) 325-4311</a>
+        <p>Mon–Fri · Sat 10–3 · Sun closed</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr">2025</span> Gabriel's Upholstery. All rights reserved.</span>
+      <span>Website by <a href="https://wilsoninnovations.net">Wilson Innovations</a></span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  (function(){
+    var header=document.querySelector('header.site');
+    function onScroll(){ if(header) header.classList.toggle('is-scrolled', window.scrollY>8); }
+    onScroll();
+    window.addEventListener('scroll',onScroll,{passive:true});
+  })();
+
+  (function(){
+    var today=new Date().getDay();
+    var li=document.querySelector('.hrs li[data-day="'+today+'"]');
+    if(li) li.classList.add('today');
+  })();
+
+  (function(){
+    var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var els=Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+    if(reduce||!('IntersectionObserver' in window)){ els.forEach(function(el){el.classList.add('is-visible');}); return; }
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); } });
+    },{rootMargin:'0px 0px 12% 0px',threshold:0});
+    els.forEach(function(el){ io.observe(el); });
+    var t=null;
+    function sweep(){ t=null; var vh=window.innerHeight;
+      els=els.filter(function(el){
+        if(el.classList.contains('is-visible')) return false;
+        if(el.getBoundingClientRect().top<vh){ el.classList.add('is-visible'); io.unobserve(el); return false; }
+        return true;
+      });
+    }
+    window.addEventListener('scroll',function(){ if(!t) t=setTimeout(sweep,90); },{passive:true});
+  })();
+</script>
+</body>
+</html>
